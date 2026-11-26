@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nyawiji Roso Cafe & Chill — cita rasa Nusantara, menyatu di hati.">
+<title>Nyawiji Roso — Cafe & Chill</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="Nyawiji Roso"><img src="assets/logo.jpg" alt="Logo Nyawiji Roso"></a>
+  <nav class="desktop-nav">
+    <a href="#home">Home</a><a href="#menu">Menu</a><a href="#ulasan">Ulasan</a><a href="#kontak">Kontak</a><a href="#admin" class="admin-link">Admin</a>
+  </nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a><a href="#menu">Menu</a><a href="#ulasan">Ulasan</a><a href="#kontak">Kontak</a><a href="#admin">Admin Dashboard</a>
+</div>
+<main>
+<section id="home" class="hero">
+ <div class="hero-image"><img src="assets/cafe.jpg" alt="Suasana bangunan dan area outdoor Cafe Nyawiji Roso"></div>
+ <div class="hero-copy">
+  <p class="eyebrow light">KOPI & KEBERSAMAAN SEJAK 2024</p>
+  <h1>Cita Rasa Nusantara,<br> Menyatu di Hati.</h1>
+  <p class="hero-desc">Temukan harmoni rasa dalam setiap tegukan. Tempat nongkrong asik dengan racikan kopi premium yang disiapkan sepenuh hati.</p>
+  <div class="hero-actions"><a class="btn primary" href="#menu">Lihat Menu Kami <span>→</span></a><a class="btn secondary" href="#kontak">Hubungi Kami</a></div>
+ </div>
+</section>
+<section class="intro section">
+ <p class="eyebrow">TENTANG KAMI</p><h2>Menyatunya Rasa dalam<br class="desktop-only"> Setiap Seduhan</h2>
+ <p class="muted intro-text">Nyawiji Roso adalah ruang untuk menikmati sajian, berbagi cerita, dan menciptakan momen kebersamaan. Hadir dengan suasana hangat dan pilihan menu yang menemani harimu.</p>
+ <div class="feature-row"><div><strong>01</strong><h3>Rasa pilihan</h3><p>Banyak pilihan makanan dan minuman untuk dinikmati.</p></div><div><strong>02</strong><h3>Tempat nyaman</h3><p>Tempat santai untuk berkumpul bersama teman dan keluarga.</p></div><div><strong>03</strong><h3>Kebersamaan</h3><p>Setiap kunjungan menjadi cerita yang berkesan.</p></div></div>
+</section>
+<section id="menu" class="section menu-section">
+ <p class="eyebrow">MENU KAMI</p><h2>Eksplorasi Rasa</h2><p class="muted">Pilih sajian favorit Anda dari biji kopi Nusantara hingga racikan teh yang menyegarkan.</p>
+ <div class="filters" role="group" aria-label="Filter menu"><button class="filter active" data-filter="Semua">Semua</button><button class="filter" data-filter="Cemilan">Cemilan</button><button class="filter" data-filter="Minuman">Minuman</button></div>
+ <p class="result-count" id="resultCount">10 pilihan untuk menemani harimu</p>
+ <div class="menu-grid" id="menuGrid"></div>
+</section>
+<section id="kontak" class="section contact-section">
+ <p class="eyebrow">CONTACT & ULASAN</p><h2>Hubungi Kami</h2>
+ <p class="muted">Punya pertanyaan atau ingin reservasi tempat? Silakan hubungi kami melalui kontak di bawah ini:</p>
+ <a class="btn primary wide" href="https://wa.me/6281234567890" target="_blank" rel="noopener">Hubungi via WhatsApp</a>
+ <p class="muted small">Kami siap membantu merencanakan kunjungan Anda.</p>
+ <div class="contact-card">
+  <div><b>Alamat</b><p>Jl. Pasubuan Utara, Tangsil Kulon, Kec. Tenggarang, Bondowoso, Jawa Timur 68281</p></div>
+  <div><b>WhatsApp</b><p>0812-3456-7890</p></div>
+  <div><b>Email</b><p>hello@nyawijiroso.com</p></div>
+  <div><b>Instagram</b><p>@nyawiji.roso</p></div>
+ </div>
+</section>
+<section id="ulasan" class="section reviews-section">
+ <p class="eyebrow">CERITA MEREKA</p><h2>Suara Pelanggan</h2><p class="muted">Lihat apa kata mereka tentang pengalaman menikmati sajian di Cafe Nyawiji Roso.</p>
+ <div class="review-layout"><div id="reviewList" class="review-list"></div>
+ <form id="reviewForm" class="review-form">
+  <h3>Tinggalkan Ulasan</h3><p class="muted small">Bagikan pengalaman Anda bersama Nyawiji Roso.</p>
+  <label>Nama Anda<input id="reviewName" required maxlength="40" placeholder="Masukkan nama Anda"></label>
+  <label>Rating Kepuasan<select id="reviewRating"><option value="5">★★★★★ (Sangat Puas)</option><option value="4">★★★★☆ (Puas)</option><option value="3">★★★☆☆ (Cukup)</option><option value="2">★★☆☆☆</option><option value="1">★☆☆☆☆</option></select></label>
+  <label>Pesan / Masukan<textarea id="reviewMessage" required rows="4" maxlength="300" placeholder="Bagaimana pengalaman Anda di cafe kami?"></textarea></label>
+  <button class="btn primary wide" type="submit">Kirim Ulasan</button><p id="reviewFeedback" class="feedback" aria-live="polite"></p>
+ </form></div>
+</section>
+<section id="admin" class="section admin-section">
+ <p class="eyebrow">ADMIN NYAWIJI</p><h2>Dashboard Overview</h2><p class="muted">Ringkasan transaksi • 01 Oct 2026</p>
+ <div class="revenue-card"><span>TOTAL PENDAPATAN</span><strong>Rp 127.000</strong><small>Ringkasan penjualan (data demo)</small></div>
+ <div class="stats"><div><strong>7</strong><span>Order</span></div><div><strong id="itemTotal">10</strong><span>Item Menu</span></div></div>
+ <h3 class="admin-heading">4 Transaksi Terakhir</h3><div class="transactions" id="transactions"></div>
+ <div class="admin-menu-head"><div><p class="eyebrow">ADMIN / DATA MENU</p><h2>Manajemen Data Menu</h2><p class="muted">Kelola produk, kategori, dan harga menu.</p></div><button class="btn primary" id="addMenuBtn">+ Tambah Menu Baru</button></div>
+ <div class="admin-products" id="adminProducts"></div>
+</section>
+</main>
+<footer><img src="assets/logo.jpg" alt=""><p>Kopi & kebersamaan sejak 2024</p><small>© 2026 Nyawiji Roso Cafe & Chill. Dibuat dengan sepenuh hati.</small></footer>
+<nav class="bottom-nav" aria-label="Navigasi cepat"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#ulasan">Ulasan</a><a href="#admin">Admin</a></nav>
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Tutup">×</button><div id="modalContent"></div></div></div>
+<script src="script.js"></script>
+</body></html>
